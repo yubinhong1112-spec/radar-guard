@@ -1,0 +1,32 @@
+{
+  "participant_id": "미확인 인원 1",
+  "session_date": "2026-10-16",
+  "timezone": "Asia/Seoul",
+  "training_participation": {
+    "status": "미학습 참여자라는 사용자 설명",
+    "independently_verified": false
+  },
+  "user_observation": "오늘 발생시킨 이벤트가 잘 표시되었다고 사용자 보고",
+  "attempt_count": null,
+  "successful_attempt_count": null,
+  "accuracy": null,
+  "snapshot_time": "2026-10-16T17:16:29+09:00",
+  "diagnostic_row_counts": {
+    "backlog_drop": 1,
+    "tick": 343,
+    "normal": 193,
+    "fall_detected": 62,
+    "fall_suspected": 1,
+    "dropped_preempt": 4,
+    "vibration_anomaly": 4
+  },
+  "limitations": [
+    "겹치는 판정 창의 행 수이며 독립 사건 수·실제 시도 횟수가 아님.",
+    "당일 정상 기준 150프레임 수집과 LSTM-AE 학습 기록이 있음. 기준 수집 참여자 식별은 로그만으로 불가. 모든 모델에 대해 완전한 미학습 시험이라고 주장하지 않음.",
+    "fall_suspected 원문 1행도 보존함. 실제 정답 라벨은 미확인.",
+    "협착 shadow 후보와 최종 경보를 구분해야 함.",
+    "오늘 관제 UI의 사건별 CSV/영속 이벤트 JSONL은 확보하지 못함. 사건 ID·시도 횟수·LLM 품질 검증을 복원했다고 주장하지 않음.",
+    "INA226 #2 미설정 상태였으므로 단일 INA 누설 구간은 모의 경로이며 독립 누설 실측이 아님.",
+    "원시 프레임에는 빈방 스캔·정상 기준·시연·이후 대기 구간도 포함됨. 모든 프레임을 사고 행동으로 간주하지 않음."
+  ]
+}

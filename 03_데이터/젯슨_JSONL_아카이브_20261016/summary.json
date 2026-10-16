@@ -1,0 +1,18 @@
+{
+  "source_jsonl_or_frames_files": 44,
+  "included_source_data_files": 40,
+  "excluded_source_data_files": 4,
+  "output_jsonl_files": 67,
+  "output_records": 80506,
+  "output_bytes": 253417862,
+  "source_nonstandard_rows": 928,
+  "today_diagnostic_rows": {
+    "backlog_drop": 1,
+    "tick": 343,
+    "normal": 193,
+    "fall_detected": 62,
+    "fall_suspected": 1,
+    "dropped_preempt": 4,
+    "vibration_anomaly": 4
+  }
+}

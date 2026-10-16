@@ -1,0 +1,19 @@
+{
+  "hash_or_reconstruction_failures": 0,
+  "date_filter_violations": 0,
+  "json_syntax_failures_except_declared_nonfinite": 0,
+  "declared_nonstandard_rows": 928,
+  "jsonl_files": 67,
+  "records": 80506,
+  "categories": {
+    "04_판정로그": 32,
+    "01_미확인_인원1_20261016": 10,
+    "03_빈방배경": 9,
+    "02_수집세션": 9,
+    "05_과거라벨백업": 7
+  },
+  "max_file_bytes": 24967192,
+  "source_data_files": 44,
+  "included_source_data_files": 40,
+  "excluded_source_data_files": 4
+}

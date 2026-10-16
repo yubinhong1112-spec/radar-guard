@@ -1,0 +1,4 @@
+# Windows에서도 실측 원본의 줄바꿈과 SHA-256을 보존한다.
+*.jsonl -text
+*.json text eol=lf
+*.md text eol=lf

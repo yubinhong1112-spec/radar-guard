@@ -1,0 +1,1840 @@
+{
+  "archive_version": 1,
+  "source_root": "/home/project",
+  "snapshot_time": "2026-10-16T17:16:29+09:00",
+  "source_snapshot_archive_sha256": "e9edd00e262649abf4273a88d9d371b46127a29baf4826239eb036c044980568",
+  "cutoff_inclusive": "2026-07-25",
+  "timezone": "Asia/Seoul",
+  "sources": [
+    {
+      "path": "clf_decisions.jsonl",
+      "bytes": 9896667,
+      "source_stat_bytes": 9896667,
+      "sha256": "3d75720b2604a3eb8a0ef61e0843a02d883a3a520f137944670cd7ec78ec0d00",
+      "source_mtime": "2026-10-16T17:04:12",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/2026-08-05/clf_decisions_20260805.jsonl",
+        "04_판정로그/2026-08-06/clf_decisions_20260806.jsonl",
+        "04_판정로그/2026-08-07/clf_decisions_20260807.jsonl",
+        "04_판정로그/2026-08-10/clf_decisions_20260810.jsonl",
+        "04_판정로그/2026-08-11/clf_decisions_20260811.jsonl",
+        "04_판정로그/2026-08-12/clf_decisions_20260812.jsonl",
+        "04_판정로그/2026-08-13/clf_decisions_20260813.jsonl",
+        "04_판정로그/2026-08-14/clf_decisions_20260814.jsonl",
+        "04_판정로그/2026-08-18/clf_decisions_20260818.jsonl",
+        "04_판정로그/2026-08-19/clf_decisions_20260819.jsonl",
+        "04_판정로그/2026-08-20/clf_decisions_20260820.jsonl",
+        "04_판정로그/2026-08-24/clf_decisions_20260824.jsonl",
+        "04_판정로그/2026-08-25/clf_decisions_20260825.jsonl",
+        "04_판정로그/2026-08-26/clf_decisions_20260826.jsonl",
+        "04_판정로그/2026-08-27/clf_decisions_20260827.jsonl",
+        "04_판정로그/2026-08-28/clf_decisions_20260828.jsonl",
+        "04_판정로그/2026-09-02/clf_decisions_20260902.jsonl",
+        "01_미확인_인원1_20261016/clf_decisions_20261016.jsonl"
+      ],
+      "source_records": 36681,
+      "selected_records": 18824,
+      "excluded_records": 17857,
+      "date_basis": {
+        "record_timestamp": 36681
+      },
+      "selected_sha256": "a3d2e45936fd73225c55fc9b8996dcb184de9f00ace0c15c613c5ac78f5aa584",
+      "disposition": "included_filtered"
+    },
+    {
+      "path": "empty_fall_pre3s_20260814_1.jsonl",
+      "bytes": 2698260,
+      "source_stat_bytes": 2698260,
+      "sha256": "a0d8a317e8d4180ed419cd2519df797f6c7c8f35d48d0a874b8e86a1ff498b5c",
+      "source_mtime": "2026-08-18T15:54:56",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "03_빈방배경/empty_fall_pre3s_20260814_1.jsonl"
+      ],
+      "source_records": 1,
+      "selected_records": 1,
+      "excluded_records": 0,
+      "date_basis": {
+        "paired_session_timestamp": 1
+      },
+      "selected_sha256": "a0d8a317e8d4180ed419cd2519df797f6c7c8f35d48d0a874b8e86a1ff498b5c",
+      "disposition": "included_full"
+    },
+    {
+      "path": "empty_fall_recollect_20260814_1.jsonl",
+      "bytes": 2562654,
+      "source_stat_bytes": 2562654,
+      "sha256": "9280aed5ea99796505cff151414934214478a887fd1a4a814cac58ebc8128e22",
+      "source_mtime": "2026-08-14T13:01:02",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "03_빈방배경/empty_fall_recollect_20260814_1.jsonl"
+      ],
+      "source_records": 1,
+      "selected_records": 1,
+      "excluded_records": 0,
+      "date_basis": {
+        "paired_session_timestamp": 1
+      },
+      "selected_sha256": "9280aed5ea99796505cff151414934214478a887fd1a4a814cac58ebc8128e22",
+      "disposition": "included_full"
+    },
+    {
+      "path": "empty_fall_weakdoppler_20260813_1.jsonl",
+      "bytes": 2215872,
+      "source_stat_bytes": 2215872,
+      "sha256": "f30f5827111a6220f57c9b5e03d1e7be0548ae98c46208ff80113ecf0eb66b72",
+      "source_mtime": "2026-08-13T15:01:12",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "03_빈방배경/empty_fall_weakdoppler_20260813_1.jsonl"
+      ],
+      "source_records": 1,
+      "selected_records": 1,
+      "excluded_records": 0,
+      "date_basis": {
+        "session_name_date": 1
+      },
+      "selected_sha256": "f30f5827111a6220f57c9b5e03d1e7be0548ae98c46208ff80113ecf0eb66b72",
+      "disposition": "included_full"
+    },
+    {
+      "path": "empty_fan_vib_levels.jsonl",
+      "bytes": 2231633,
+      "source_stat_bytes": 2231633,
+      "sha256": "4e55889fc2d1aea0d27df15bfb969e526bd2f925b038a09b45da0ec7fe059fed",
+      "source_mtime": "2026-08-18T16:26:05",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "03_빈방배경/empty_fan_vib_levels.jsonl"
+      ],
+      "source_records": 1,
+      "selected_records": 1,
+      "excluded_records": 0,
+      "date_basis": {
+        "paired_session_timestamp": 1
+      },
+      "selected_sha256": "4e55889fc2d1aea0d27df15bfb969e526bd2f925b038a09b45da0ec7fe059fed",
+      "disposition": "included_full"
+    },
+    {
+      "path": "empty_pinch_motion_0821.jsonl",
+      "bytes": 5440710,
+      "source_stat_bytes": 5440710,
+      "sha256": "3685d4f634308c1038fb7a01c22e09a4a5ec04bfbe30293991d126529b068ebb",
+      "source_mtime": "2026-08-21T16:04:09",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "03_빈방배경/empty_pinch_motion_0821.jsonl"
+      ],
+      "source_records": 2,
+      "selected_records": 2,
+      "excluded_records": 0,
+      "date_basis": {
+        "paired_session_timestamp": 2
+      },
+      "selected_sha256": "3685d4f634308c1038fb7a01c22e09a4a5ec04bfbe30293991d126529b068ebb",
+      "disposition": "included_full"
+    },
+    {
+      "path": "empty_pinch_video_0824.jsonl",
+      "bytes": 2392864,
+      "source_stat_bytes": 2392864,
+      "sha256": "3b3d150a320a706bcb3bfa03863289be1f012e3d59bb110b69533e555fdf8852",
+      "source_mtime": "2026-08-24T13:39:43",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "03_빈방배경/empty_pinch_video_0824.jsonl"
+      ],
+      "source_records": 1,
+      "selected_records": 1,
+      "excluded_records": 0,
+      "date_basis": {
+        "paired_session_timestamp": 1
+      },
+      "selected_sha256": "3b3d150a320a706bcb3bfa03863289be1f012e3d59bb110b69533e555fdf8852",
+      "disposition": "included_full"
+    },
+    {
+      "path": "empty_pinch_video_A_neg_0824.jsonl",
+      "bytes": 2930375,
+      "source_stat_bytes": 2930375,
+      "sha256": "43f2b0f8c54fd4b8237677f399a9e4ffa2c1f7547eb9284eb17977cca726cdba",
+      "source_mtime": "2026-08-24T14:46:09",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "03_빈방배경/empty_pinch_video_A_neg_0824.jsonl"
+      ],
+      "source_records": 1,
+      "selected_records": 1,
+      "excluded_records": 0,
+      "date_basis": {
+        "paired_session_timestamp": 1
+      },
+      "selected_sha256": "43f2b0f8c54fd4b8237677f399a9e4ffa2c1f7547eb9284eb17977cca726cdba",
+      "disposition": "included_full"
+    },
+    {
+      "path": "empty_roi_20260812_1.jsonl",
+      "bytes": 2314397,
+      "source_stat_bytes": 2314397,
+      "sha256": "563af9e37d72c41b785444fd78a78d5b5c93aa9f6d8d752af87663ba0264b1d3",
+      "source_mtime": "2026-08-12T15:37:23",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "03_빈방배경/empty_roi_20260812_1.jsonl"
+      ],
+      "source_records": 1,
+      "selected_records": 1,
+      "excluded_records": 0,
+      "date_basis": {
+        "paired_session_timestamp": 1
+      },
+      "selected_sha256": "563af9e37d72c41b785444fd78a78d5b5c93aa9f6d8d752af87663ba0264b1d3",
+      "disposition": "included_full"
+    },
+    {
+      "path": "empty_room_raw.jsonl",
+      "bytes": 447417,
+      "source_stat_bytes": 447417,
+      "sha256": "d5df929f0eaa6673467a9163d43d657abfb1958fc485858c61d03aad02395052",
+      "source_mtime": "2026-08-11T16:20:03",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "03_빈방배경/empty_room_raw.jsonl"
+      ],
+      "source_records": 123,
+      "selected_records": 123,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 123
+      },
+      "selected_sha256": "d5df929f0eaa6673467a9163d43d657abfb1958fc485858c61d03aad02395052",
+      "disposition": "included_full"
+    },
+    {
+      "path": "events_collect.jsonl",
+      "bytes": 21715701,
+      "source_stat_bytes": 21715701,
+      "sha256": "2ca47b455f4cd8e62c49c547fab7dac8ab26f52539ab0b189f4a753cc27cfca0",
+      "source_mtime": "2026-08-21T16:51:08",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "02_수집세션/세션미지정_20260811/events_collect.jsonl"
+      ],
+      "source_records": 810,
+      "selected_records": 11,
+      "excluded_records": 799,
+      "date_basis": {
+        "record_timestamp": 810
+      },
+      "selected_sha256": "3ee527ff9261a93cfbe0620923baa6030d752790e9acbdb8fc8a619d5b0759d7",
+      "disposition": "included_filtered"
+    },
+    {
+      "path": "events_collect_new.jsonl",
+      "bytes": 837633,
+      "source_stat_bytes": 837633,
+      "sha256": "febbc876405605b769f87d3a389dc103324184d5d46ece3848e5117d9d4704e2",
+      "source_mtime": "2026-08-21T16:51:09",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [],
+      "source_records": 244,
+      "selected_records": 0,
+      "excluded_records": 244,
+      "date_basis": {
+        "record_timestamp": 244
+      },
+      "disposition": "excluded_before_cutoff_or_undated",
+      "reason": "7/25 이전 또는 수집 시각 없는 구형 프레임 백업; 수정일만으로 포함하지 않음"
+    },
+    {
+      "path": "events_fall_5people_20260813_1.jsonl",
+      "bytes": 9307418,
+      "source_stat_bytes": 9307418,
+      "sha256": "b76c6d24c07a71aeb0e552a90d0faf3841e8430769fe5e53a77d4d6c76591acd",
+      "source_mtime": "2026-08-21T16:51:10",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "02_수집세션/fall_5people_20260813_1/events_fall_5people_20260813_1.jsonl"
+      ],
+      "source_records": 137,
+      "selected_records": 137,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 137
+      },
+      "selected_sha256": "b76c6d24c07a71aeb0e552a90d0faf3841e8430769fe5e53a77d4d6c76591acd",
+      "disposition": "included_full"
+    },
+    {
+      "path": "events_fall_pre3s_20260814_1.jsonl",
+      "bytes": 17104384,
+      "source_stat_bytes": 17104384,
+      "sha256": "07e4adf1167fa74a3c844af6b450d7a8e58f4cf4932d6c9f55c518e5f4540bf2",
+      "source_mtime": "2026-08-21T16:51:12",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "02_수집세션/fall_pre3s_20260814_1/events_fall_pre3s_20260814_1.jsonl"
+      ],
+      "source_records": 138,
+      "selected_records": 138,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 138
+      },
+      "selected_sha256": "07e4adf1167fa74a3c844af6b450d7a8e58f4cf4932d6c9f55c518e5f4540bf2",
+      "disposition": "included_full"
+    },
+    {
+      "path": "events_fall_recollect_20260814_1.jsonl",
+      "bytes": 11579402,
+      "source_stat_bytes": 11579402,
+      "sha256": "31512d564ea781f9eb59535451a218366783013e5f2b68411ba1a6a178c26b28",
+      "source_mtime": "2026-08-21T16:51:14",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "02_수집세션/fall_recollect_20260814_1/events_fall_recollect_20260814_1.jsonl"
+      ],
+      "source_records": 137,
+      "selected_records": 137,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 137
+      },
+      "selected_sha256": "31512d564ea781f9eb59535451a218366783013e5f2b68411ba1a6a178c26b28",
+      "disposition": "included_full"
+    },
+    {
+      "path": "events_fan_vib_levels.jsonl",
+      "bytes": 1905993,
+      "source_stat_bytes": 1905993,
+      "sha256": "ac8196e9b6371eff963f70543a311a0e0108738de51b3da593d6fa93c5c1130a",
+      "source_mtime": "2026-08-18T16:32:01",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "02_수집세션/fan_vib_levels/events_fan_vib_levels.jsonl"
+      ],
+      "source_records": 30,
+      "selected_records": 30,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 30
+      },
+      "selected_sha256": "ac8196e9b6371eff963f70543a311a0e0108738de51b3da593d6fa93c5c1130a",
+      "disposition": "included_full"
+    },
+    {
+      "path": "events_pinch_motion_0821.jsonl",
+      "bytes": 10634882,
+      "source_stat_bytes": 10634882,
+      "sha256": "ed86a88ed93b21344c2270725138e1b03630ea8c675cbe2b482d79f4781c0346",
+      "source_mtime": "2026-08-21T16:46:26",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "02_수집세션/pinch_motion_0821/events_pinch_motion_0821.jsonl"
+      ],
+      "source_records": 105,
+      "selected_records": 105,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 105
+      },
+      "selected_sha256": "ed86a88ed93b21344c2270725138e1b03630ea8c675cbe2b482d79f4781c0346",
+      "disposition": "included_full"
+    },
+    {
+      "path": "events_pinch_video_0824.jsonl",
+      "bytes": 3358369,
+      "source_stat_bytes": 3358369,
+      "sha256": "2dfeac7fc15efc8ddb6ea25a17a49af18fc94284169b0e3d5963dbcccca36524",
+      "source_mtime": "2026-08-24T13:45:44",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "02_수집세션/pinch_video_0824/events_pinch_video_0824.jsonl"
+      ],
+      "source_records": 30,
+      "selected_records": 30,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 30
+      },
+      "selected_sha256": "2dfeac7fc15efc8ddb6ea25a17a49af18fc94284169b0e3d5963dbcccca36524",
+      "disposition": "included_full"
+    },
+    {
+      "path": "events_pinch_video_A_neg_0824.jsonl",
+      "bytes": 3927265,
+      "source_stat_bytes": 3927265,
+      "sha256": "74982ea71a0d44c9b8b020cbf4c65778869bd92953b06c7d58e22c2f6946dd5e",
+      "source_mtime": "2026-08-24T14:50:47",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "02_수집세션/pinch_video_A_neg_0824/events_pinch_video_A_neg_0824.jsonl"
+      ],
+      "source_records": 30,
+      "selected_records": 30,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 30
+      },
+      "selected_sha256": "74982ea71a0d44c9b8b020cbf4c65778869bd92953b06c7d58e22c2f6946dd5e",
+      "disposition": "included_full"
+    },
+    {
+      "path": "events_roi_20260812_1.jsonl",
+      "bytes": 13734443,
+      "source_stat_bytes": 13734443,
+      "sha256": "ce898a525a3fea84a0e695f67c155e02ba9766d571f581281492c27590cbd88d",
+      "source_mtime": "2026-08-21T16:51:16",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "02_수집세션/roi_20260812_1/events_roi_20260812_1.jsonl"
+      ],
+      "source_records": 178,
+      "selected_records": 178,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 178
+      },
+      "selected_sha256": "ce898a525a3fea84a0e695f67c155e02ba9766d571f581281492c27590cbd88d",
+      "disposition": "included_full"
+    },
+    {
+      "path": "fall_suspected.jsonl",
+      "bytes": 24025,
+      "source_stat_bytes": 24025,
+      "sha256": "5252f6d5d7051302767d91b38bc786fabf6091604c22f88eb8ffc40359bbb799",
+      "source_mtime": "2026-10-16T16:57:31",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/2026-08-06/fall_suspected_20260806.jsonl",
+        "04_판정로그/2026-08-14/fall_suspected_20260814.jsonl",
+        "04_판정로그/2026-08-20/fall_suspected_20260820.jsonl",
+        "04_판정로그/2026-09-02/fall_suspected_20260902.jsonl",
+        "01_미확인_인원1_20261016/fall_suspected_20261016.jsonl"
+      ],
+      "source_records": 11,
+      "selected_records": 11,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 11
+      },
+      "selected_sha256": "5252f6d5d7051302767d91b38bc786fabf6091604c22f88eb8ffc40359bbb799",
+      "disposition": "included_full"
+    },
+    {
+      "path": "stage1_filtered.json",
+      "bytes": 81213516,
+      "source_stat_bytes": 81213516,
+      "sha256": "2d877a3926f94d52541734b1106f8df857d2e96d20fe12c0bf1ba5c5e3add58d",
+      "source_mtime": "2026-10-16T17:16:29",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "01_미확인_인원1_20261016/레이더_프레임/stage1_filtered.part001.jsonl",
+        "01_미확인_인원1_20261016/레이더_프레임/stage1_filtered.part002.jsonl",
+        "01_미확인_인원1_20261016/레이더_프레임/stage1_filtered.part003.jsonl",
+        "01_미확인_인원1_20261016/레이더_프레임/stage1_filtered.part004.jsonl"
+      ],
+      "source_records": 27647,
+      "selected_records": 27647,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 27647
+      },
+      "selected_sha256": "2d877a3926f94d52541734b1106f8df857d2e96d20fe12c0bf1ba5c5e3add58d",
+      "disposition": "included_full"
+    },
+    {
+      "path": "deploy_backup_20260821_154130/events_pinch_motion_0821_before_still_20260821_164625.jsonl",
+      "bytes": 10634912,
+      "source_stat_bytes": 10634912,
+      "sha256": "849e6e66301eb59473361a8aca4b2a54f2b17d22db73ad822ec431be406c283d",
+      "source_mtime": "2026-08-21T16:22:19",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "05_과거라벨백업/deploy_backup_20260821_154130/events_pinch_motion_0821_before_still_20260821_164625.jsonl"
+      ],
+      "source_records": 105,
+      "selected_records": 105,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 105
+      },
+      "selected_sha256": "849e6e66301eb59473361a8aca4b2a54f2b17d22db73ad822ec431be406c283d",
+      "disposition": "included_full"
+    },
+    {
+      "path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_collect.jsonl",
+      "bytes": 21715872,
+      "source_stat_bytes": 21715872,
+      "sha256": "eff71fd7cad928c3b62d1db6a04666fa5fefbe8d444320924c1a5d0d6c6bcb0d",
+      "source_mtime": "2026-08-11T16:21:14",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_collect.jsonl"
+      ],
+      "source_records": 810,
+      "selected_records": 11,
+      "excluded_records": 799,
+      "date_basis": {
+        "record_timestamp": 810
+      },
+      "selected_sha256": "2abe709a1064566e651f3b23573d9b815dc34921bdcfe20d93270fce7f78b412",
+      "disposition": "included_filtered"
+    },
+    {
+      "path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_collect_new.jsonl",
+      "bytes": 837653,
+      "source_stat_bytes": 837653,
+      "sha256": "c7c1180120a32399fa14948e0318a2a17e270bbaa5beab95c5de92b58df7a190",
+      "source_mtime": "2026-07-08T21:58:46",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [],
+      "source_records": 244,
+      "selected_records": 0,
+      "excluded_records": 244,
+      "date_basis": {
+        "record_timestamp": 244
+      },
+      "disposition": "excluded_before_cutoff_or_undated",
+      "reason": "7/25 이전 또는 수집 시각 없는 구형 프레임 백업; 수정일만으로 포함하지 않음"
+    },
+    {
+      "path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_5people_20260813_1.jsonl",
+      "bytes": 9307433,
+      "source_stat_bytes": 9307433,
+      "sha256": "815135eb6578133f03780c0b69409944cbf2be7f41ad9116d604c14bb3097e5a",
+      "source_mtime": "2026-08-13T15:25:30",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_5people_20260813_1.jsonl"
+      ],
+      "source_records": 137,
+      "selected_records": 137,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 137
+      },
+      "selected_sha256": "815135eb6578133f03780c0b69409944cbf2be7f41ad9116d604c14bb3097e5a",
+      "disposition": "included_full"
+    },
+    {
+      "path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_pre3s_20260814_1.jsonl",
+      "bytes": 17104399,
+      "source_stat_bytes": 17104399,
+      "sha256": "ba79c64e39453bc4a51a2c1e4e99dc78e03572977e2c49b02f3910cddad709d3",
+      "source_mtime": "2026-08-18T15:54:56",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_pre3s_20260814_1.jsonl"
+      ],
+      "source_records": 138,
+      "selected_records": 138,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 138
+      },
+      "selected_sha256": "ba79c64e39453bc4a51a2c1e4e99dc78e03572977e2c49b02f3910cddad709d3",
+      "disposition": "included_full"
+    },
+    {
+      "path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_recollect_20260814_1.jsonl",
+      "bytes": 11579417,
+      "source_stat_bytes": 11579417,
+      "sha256": "e927c0dc4ade124c3fc9ba3677c2ca62686d8aaa67015eb817e9d439585836da",
+      "source_mtime": "2026-08-14T13:31:13",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_recollect_20260814_1.jsonl"
+      ],
+      "source_records": 137,
+      "selected_records": 137,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 137
+      },
+      "selected_sha256": "e927c0dc4ade124c3fc9ba3677c2ca62686d8aaa67015eb817e9d439585836da",
+      "disposition": "included_full"
+    },
+    {
+      "path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_roi_20260812_1.jsonl",
+      "bytes": 13734464,
+      "source_stat_bytes": 13734464,
+      "sha256": "78101851e0b80b866efece2dcb68140931a6a4723df5921cec447d09f0b2a8b9",
+      "source_mtime": "2026-08-12T16:03:41",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_roi_20260812_1.jsonl"
+      ],
+      "source_records": 178,
+      "selected_records": 178,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 178
+      },
+      "selected_sha256": "78101851e0b80b866efece2dcb68140931a6a4723df5921cec447d09f0b2a8b9",
+      "disposition": "included_full"
+    },
+    {
+      "path": "backup_codex_20260805_152347/clf_decisions.jsonl",
+      "bytes": 4254225,
+      "source_stat_bytes": 4254225,
+      "sha256": "479429ebd81def5f3af7e2b25f6154db05157afd0016ca5ac9a67279d72729fc",
+      "source_mtime": "2026-07-12T18:15:29",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [],
+      "source_records": 17857,
+      "selected_records": 0,
+      "excluded_records": 17857,
+      "date_basis": {
+        "record_timestamp": 17857
+      },
+      "disposition": "excluded_before_cutoff_or_undated",
+      "reason": "7/25 이전 또는 수집 시각 없는 구형 프레임 백업; 수정일만으로 포함하지 않음"
+    },
+    {
+      "path": "backup_codex_20260805_152347/stage1_filtered.json",
+      "bytes": 22670090,
+      "source_stat_bytes": 22670090,
+      "sha256": "328bb23cb72b375091a9e28230612b08667a8680fb8ed8d36f596fddd908bbb0",
+      "source_mtime": "2026-07-12T18:15:44",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [],
+      "source_records": 9222,
+      "selected_records": 0,
+      "excluded_records": 9222,
+      "date_basis": {},
+      "disposition": "excluded_before_cutoff_or_undated",
+      "reason": "7/25 이전 또는 수집 시각 없는 구형 프레임 백업; 수정일만으로 포함하지 않음"
+    },
+    {
+      "path": "logs/jetson_sender_demo_20261016.log",
+      "bytes": 177958,
+      "source_stat_bytes": 177958,
+      "sha256": "6628a17e4f05ee999fa785455bf3eb9967ab9293d86040ef2c0654f8162de439",
+      "source_mtime": "2026-10-16T17:16:29",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "01_미확인_인원1_20261016/실행기록/jetson_sender_demo_20261016.jsonl"
+      ],
+      "disposition": "included_supporting_log",
+      "selected_records": 2689
+    },
+    {
+      "path": "logs/pinch_shadow_20260824_131201.jsonl",
+      "bytes": 6479,
+      "source_stat_bytes": 6479,
+      "sha256": "276aef9b4c8bf33eb868fc0c7ce4eae6be12e334f7e48357142e60f5313ac3ae",
+      "source_mtime": "2026-08-24T13:13:13",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260824_131201.jsonl"
+      ],
+      "source_records": 23,
+      "selected_records": 23,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 23
+      },
+      "selected_sha256": "276aef9b4c8bf33eb868fc0c7ce4eae6be12e334f7e48357142e60f5313ac3ae",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260824_132528.jsonl",
+      "bytes": 3661,
+      "source_stat_bytes": 3661,
+      "sha256": "9b70b4bb1131ea89e6fe0ee28d1065253c82e2319dcf58f1e949f98b1418cbba",
+      "source_mtime": "2026-08-24T13:26:06",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260824_132528.jsonl"
+      ],
+      "source_records": 13,
+      "selected_records": 13,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 13
+      },
+      "selected_sha256": "9b70b4bb1131ea89e6fe0ee28d1065253c82e2319dcf58f1e949f98b1418cbba",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260824_151625.jsonl",
+      "bytes": 10733,
+      "source_stat_bytes": 10733,
+      "sha256": "cccb0223a05be475940afdec7e8367667ab1f3dbd593f252b1743eb44ddc6498",
+      "source_mtime": "2026-08-24T15:18:49",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260824_151625.jsonl"
+      ],
+      "source_records": 38,
+      "selected_records": 38,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 38
+      },
+      "selected_sha256": "cccb0223a05be475940afdec7e8367667ab1f3dbd593f252b1743eb44ddc6498",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260825_164854.jsonl",
+      "bytes": 7622,
+      "source_stat_bytes": 7622,
+      "sha256": "4ada42645833d0bdbee8731168a741aa6e0e2d50ffc107023aa81fe8a106725e",
+      "source_mtime": "2026-08-25T16:49:53",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260825_164854.jsonl"
+      ],
+      "source_records": 27,
+      "selected_records": 27,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 27
+      },
+      "selected_sha256": "4ada42645833d0bdbee8731168a741aa6e0e2d50ffc107023aa81fe8a106725e",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260826_134306.jsonl",
+      "bytes": 26807,
+      "source_stat_bytes": 26807,
+      "sha256": "7f9c8a8ae068f4f7f699e478f5cc0892b2cdc0d29c2bfc084b1b89d4c38365c7",
+      "source_mtime": "2026-08-26T13:54:36",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260826_134306.jsonl"
+      ],
+      "source_records": 95,
+      "selected_records": 95,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 95
+      },
+      "selected_sha256": "7f9c8a8ae068f4f7f699e478f5cc0892b2cdc0d29c2bfc084b1b89d4c38365c7",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260826_141725.jsonl",
+      "bytes": 14966,
+      "source_stat_bytes": 14966,
+      "sha256": "ddf789fdf2b48135c79efbecf8cef2173e3abb5ac3fe646c5958723696197dde",
+      "source_mtime": "2026-08-26T14:22:15",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260826_141725.jsonl"
+      ],
+      "source_records": 53,
+      "selected_records": 53,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 53
+      },
+      "selected_sha256": "ddf789fdf2b48135c79efbecf8cef2173e3abb5ac3fe646c5958723696197dde",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260826_151204.jsonl",
+      "bytes": 34009,
+      "source_stat_bytes": 34009,
+      "sha256": "ec8ebca2ae7b332be7ce4d21f3782200c296dbcb6a440fbe28a20dddbbfaba20",
+      "source_mtime": "2026-08-26T15:15:06",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260826_151204.jsonl"
+      ],
+      "source_records": 59,
+      "selected_records": 59,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 59
+      },
+      "selected_sha256": "ec8ebca2ae7b332be7ce4d21f3782200c296dbcb6a440fbe28a20dddbbfaba20",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260826_155347.jsonl",
+      "bytes": 15883,
+      "source_stat_bytes": 15883,
+      "sha256": "f800e26ee22d10439f61fc09227bc43b5c9a7a40ffba04f05de9c027305e1308",
+      "source_mtime": "2026-08-26T15:55:42",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260826_155347.jsonl"
+      ],
+      "source_records": 25,
+      "selected_records": 25,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 25
+      },
+      "selected_sha256": "f800e26ee22d10439f61fc09227bc43b5c9a7a40ffba04f05de9c027305e1308",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260826_160348.jsonl",
+      "bytes": 17515,
+      "source_stat_bytes": 17515,
+      "sha256": "244f46aadb4768e66ee4df8f37810a0d976ee0ac5e84e77cc41244e0caaaad40",
+      "source_mtime": "2026-08-26T16:04:28",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260826_160348.jsonl"
+      ],
+      "source_records": 26,
+      "selected_records": 26,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 26
+      },
+      "selected_sha256": "244f46aadb4768e66ee4df8f37810a0d976ee0ac5e84e77cc41244e0caaaad40",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260827_142917.jsonl",
+      "bytes": 55947,
+      "source_stat_bytes": 55947,
+      "sha256": "ac60c49fe8d1f5776b6acc17007299b0dd3e9c6325e52c225e0404365ae0e837",
+      "source_mtime": "2026-08-27T14:33:07",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260827_142917.jsonl"
+      ],
+      "source_records": 91,
+      "selected_records": 91,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 91
+      },
+      "selected_sha256": "ac60c49fe8d1f5776b6acc17007299b0dd3e9c6325e52c225e0404365ae0e837",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20260828_120516.jsonl",
+      "bytes": 18253,
+      "source_stat_bytes": 18253,
+      "sha256": "78096af04ac8545e3da53060c9d0588b6a511a0ffa976ec51f93b9f215f23454",
+      "source_mtime": "2026-08-28T12:06:26",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "04_판정로그/협착_shadow/pinch_shadow_20260828_120516.jsonl"
+      ],
+      "source_records": 27,
+      "selected_records": 27,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 27
+      },
+      "selected_sha256": "78096af04ac8545e3da53060c9d0588b6a511a0ffa976ec51f93b9f215f23454",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/pinch_shadow_20261016_170107.jsonl",
+      "bytes": 32309,
+      "source_stat_bytes": 32309,
+      "sha256": "a4766e02d3b8fed896328f95c3fc3b37de6b1e8dba5010a43db7e3421c0a2e23",
+      "source_mtime": "2026-10-16T17:04:12",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "01_미확인_인원1_20261016/pinch_shadow_20261016_170107.jsonl"
+      ],
+      "source_records": 49,
+      "selected_records": 49,
+      "excluded_records": 0,
+      "date_basis": {
+        "record_timestamp": 49
+      },
+      "selected_sha256": "a4766e02d3b8fed896328f95c3fc3b37de6b1e8dba5010a43db7e3421c0a2e23",
+      "disposition": "included_full"
+    },
+    {
+      "path": "logs/radar_parser_demo_20261016.log",
+      "bytes": 819759,
+      "source_stat_bytes": 819759,
+      "sha256": "83a546c32c219b2d783b57adddc2a8e8082f29d4d2fa9e66bef9546480273f39",
+      "source_mtime": "2026-10-16T17:16:29",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "01_미확인_인원1_20261016/실행기록/radar_parser_demo_20261016.jsonl"
+      ],
+      "disposition": "included_supporting_log",
+      "selected_records": 29142
+    },
+    {
+      "path": "logs/user_ui_demo_20261016.log",
+      "bytes": 151,
+      "source_stat_bytes": 151,
+      "sha256": "5151ee930d77fa30fe52bbf36545ead5a76e5a06f66f850676b93998b56ec015",
+      "source_mtime": "2026-10-16T16:30:22",
+      "partial_tail_bytes_excluded": 0,
+      "outputs": [
+        "01_미확인_인원1_20261016/실행기록/user_ui_demo_20261016.jsonl"
+      ],
+      "disposition": "included_supporting_log",
+      "selected_records": 2
+    },
+    {
+      "path": "events_pinch_video_0824.jsonl.bak_20260824_134544",
+      "bytes": 3467580,
+      "source_stat_bytes": 3467580,
+      "sha256": "5e901cdc5a452a95cdbd6799455ea072019efde411f9a24dde187c4d96490760",
+      "source_mtime": "2026-08-24T13:44:07",
+      "partial_tail_bytes_excluded": 0,
+      "source_records": 31,
+      "selected_records": 31,
+      "excluded_records": 0,
+      "selected_sha256": "5e901cdc5a452a95cdbd6799455ea072019efde411f9a24dde187c4d96490760",
+      "disposition": "included_full",
+      "date_basis": {
+        "record_timestamp": 31
+      },
+      "outputs": [
+        "05_과거라벨백업/파일명백업/events_pinch_video_0824_20260824_134544.jsonl"
+      ],
+      "supplemental_capture_time": "2026-10-16T17:23:38+09:00",
+      "note": "확장자 .jsonl.bak 파일까지 추가 조사하여 확보한 정적 백업"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "04_판정로그/2026-08-05/clf_decisions_20260805.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 345844,
+      "sha256": "8930a4b9ec62203a00092606f33f5a7f83ae58c7cd2e170998cffa536b3dcbff",
+      "records": 1403,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 17858,
+      "source_line_last": 19260,
+      "time_min": "2026-08-05T15:26:14.330+09:00",
+      "time_max": "2026-08-05T16:56:20.180+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-06/clf_decisions_20260806.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 190505,
+      "sha256": "7eab9a97bd6452b242fc9d0d92e4474fc04698b51e27941119ef76eabe0f69b3",
+      "records": 748,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 19261,
+      "source_line_last": 20008,
+      "time_min": "2026-08-06T14:02:42.930+09:00",
+      "time_max": "2026-08-06T15:10:29.350+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-07/clf_decisions_20260807.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 825,
+      "sha256": "d1f1fee8dc42c00bd0543119797595d25cc9be8afaa4f0fb7b56fc8b30be37e1",
+      "records": 3,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 20009,
+      "source_line_last": 20011,
+      "time_min": "2026-08-07T16:45:31.870+09:00",
+      "time_max": "2026-08-07T16:45:32.340+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-10/clf_decisions_20260810.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 1337864,
+      "sha256": "f717af6ca6fb59f5ed55a0b9d9f78c7d35480863d45c4b915653b071ef2a64a5",
+      "records": 5329,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 20012,
+      "source_line_last": 25340,
+      "time_min": "2026-08-10T15:35:37.690+09:00",
+      "time_max": "2026-08-10T16:48:56.000+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-11/clf_decisions_20260811.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 363473,
+      "sha256": "fcbb2f71e13769e1f6354874e83898cdbc73f462fde97c7d5f2b8a6cce8f6425",
+      "records": 1772,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 25341,
+      "source_line_last": 27112,
+      "time_min": "2026-08-11T11:16:08.220+09:00",
+      "time_max": "2026-08-11T16:18:58.890+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-12/clf_decisions_20260812.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 257346,
+      "sha256": "34a78875fcda58caaddee5bf3b4bc361d771f709641dde4c267267dad98b64c1",
+      "records": 989,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 27113,
+      "source_line_last": 28101,
+      "time_min": "2026-08-12T12:54:10.270+09:00",
+      "time_max": "2026-08-12T16:55:07.490+09:00",
+      "source_nonstandard_rows": 926
+    },
+    {
+      "path": "04_판정로그/2026-08-13/clf_decisions_20260813.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 56358,
+      "sha256": "ac3938cbf00348d90eeedeabcabf4c06c616a0415446840797f3cf48b4de9050",
+      "records": 218,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 28102,
+      "source_line_last": 28319,
+      "time_min": "2026-08-13T12:03:51.490+09:00",
+      "time_max": "2026-08-13T16:45:08.530+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-14/clf_decisions_20260814.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 13841,
+      "sha256": "c19df251f240efe60697a1d9b1d711e415e9e32fd027fb64ecb0aa5a5d4964e1",
+      "records": 46,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 28320,
+      "source_line_last": 28365,
+      "time_min": "2026-08-14T14:50:07.280+09:00",
+      "time_max": "2026-08-14T14:51:41.290+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-18/clf_decisions_20260818.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 985,
+      "sha256": "f429b666e309d756c0923dd6f9cbb68072117fc01dd04f89a47bddaeeded9fd5",
+      "records": 3,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 28366,
+      "source_line_last": 28368,
+      "time_min": "2026-08-18T16:39:43.780+09:00",
+      "time_max": "2026-08-18T16:39:45.060+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-19/clf_decisions_20260819.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 597855,
+      "sha256": "c6aae48dc412e559b12b8b15e5c9d601a0191695e1e3bd116710a44297c5a11d",
+      "records": 1602,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 28369,
+      "source_line_last": 29970,
+      "time_min": "2026-08-19T13:33:30.430+09:00",
+      "time_max": "2026-08-19T16:51:30.270+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-20/clf_decisions_20260820.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 380013,
+      "sha256": "bb9195859253bc79304d26b2c8c1b4640254955d25d8c9c48de2f58438df0af9",
+      "records": 1020,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 29971,
+      "source_line_last": 30990,
+      "time_min": "2026-08-20T11:20:39.450+09:00",
+      "time_max": "2026-08-20T16:07:14.120+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-24/clf_decisions_20260824.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 280808,
+      "sha256": "c1e86a5c728144045db6d44ad99f8fc0ba33b30814a3bdaf0af7894b01e0a89b",
+      "records": 757,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 30991,
+      "source_line_last": 31747,
+      "time_min": "2026-08-24T13:10:26.670+09:00",
+      "time_max": "2026-08-24T15:20:15.700+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-25/clf_decisions_20260825.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 119578,
+      "sha256": "29ab4377e92a75cd7322c372379fcc1751467df5ebefbd0dee5ac4195cc42ac5",
+      "records": 324,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 31748,
+      "source_line_last": 32071,
+      "time_min": "2026-08-25T16:34:14.610+09:00",
+      "time_max": "2026-08-25T16:51:41.760+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-26/clf_decisions_20260826.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 520777,
+      "sha256": "a4354e934b24bda7c1ff80eabf34ca4cc11d590f91919d22d5830728542c8621",
+      "records": 1407,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 32072,
+      "source_line_last": 33478,
+      "time_min": "2026-08-26T13:41:29.460+09:00",
+      "time_max": "2026-08-26T16:04:27.500+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-27/clf_decisions_20260827.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 189090,
+      "sha256": "b2b2f5ce2f76f4266daa5f18c358950c11bfcece89978fa57aef0a1ea4934df1",
+      "records": 542,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 33479,
+      "source_line_last": 34020,
+      "time_min": "2026-08-27T14:10:58.700+09:00",
+      "time_max": "2026-08-27T14:39:32.570+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-28/clf_decisions_20260828.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 221200,
+      "sha256": "3318d7bc43936a1dd0ba9691198adc89278b9f9d27b423d97963d093582963af",
+      "records": 597,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 34021,
+      "source_line_last": 34617,
+      "time_min": "2026-08-28T11:49:26.470+09:00",
+      "time_max": "2026-08-28T12:07:56.710+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-09-02/clf_decisions_20260902.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 540092,
+      "sha256": "fd58d4da080ce3fece40501122cf18e08a52936365d8f8d601c00171212e4438",
+      "records": 1456,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 34618,
+      "source_line_last": 36073,
+      "time_min": "2026-09-02T16:33:39.800+09:00",
+      "time_max": "2026-09-02T17:00:15.940+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "01_미확인_인원1_20261016/clf_decisions_20261016.jsonl",
+      "source_path": "clf_decisions.jsonl",
+      "bytes": 225988,
+      "sha256": "aad0cb26b5799960e37ef3c182cb53199fc0a20ed2711f7b2e8aba74c145753a",
+      "records": 608,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 36074,
+      "source_line_last": 36681,
+      "time_min": "2026-10-16T16:46:26.420+09:00",
+      "time_max": "2026-10-16T17:04:12.850+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "03_빈방배경/empty_fall_pre3s_20260814_1.jsonl",
+      "source_path": "empty_fall_pre3s_20260814_1.jsonl",
+      "bytes": 2698260,
+      "sha256": "a0d8a317e8d4180ed419cd2519df797f6c7c8f35d48d0a874b8e86a1ff498b5c",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 1,
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "03_빈방배경/empty_fall_recollect_20260814_1.jsonl",
+      "source_path": "empty_fall_recollect_20260814_1.jsonl",
+      "bytes": 2562654,
+      "sha256": "9280aed5ea99796505cff151414934214478a887fd1a4a814cac58ebc8128e22",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 1,
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "03_빈방배경/empty_fall_weakdoppler_20260813_1.jsonl",
+      "source_path": "empty_fall_weakdoppler_20260813_1.jsonl",
+      "bytes": 2215872,
+      "sha256": "f30f5827111a6220f57c9b5e03d1e7be0548ae98c46208ff80113ecf0eb66b72",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 1,
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "03_빈방배경/empty_fan_vib_levels.jsonl",
+      "source_path": "empty_fan_vib_levels.jsonl",
+      "bytes": 2231633,
+      "sha256": "4e55889fc2d1aea0d27df15bfb969e526bd2f925b038a09b45da0ec7fe059fed",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 1,
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "03_빈방배경/empty_pinch_motion_0821.jsonl",
+      "source_path": "empty_pinch_motion_0821.jsonl",
+      "bytes": 5440710,
+      "sha256": "3685d4f634308c1038fb7a01c22e09a4a5ec04bfbe30293991d126529b068ebb",
+      "records": 2,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 2,
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "03_빈방배경/empty_pinch_video_0824.jsonl",
+      "source_path": "empty_pinch_video_0824.jsonl",
+      "bytes": 2392864,
+      "sha256": "3b3d150a320a706bcb3bfa03863289be1f012e3d59bb110b69533e555fdf8852",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 1,
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "03_빈방배경/empty_pinch_video_A_neg_0824.jsonl",
+      "source_path": "empty_pinch_video_A_neg_0824.jsonl",
+      "bytes": 2930375,
+      "sha256": "43f2b0f8c54fd4b8237677f399a9e4ffa2c1f7547eb9284eb17977cca726cdba",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 1,
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "03_빈방배경/empty_roi_20260812_1.jsonl",
+      "source_path": "empty_roi_20260812_1.jsonl",
+      "bytes": 2314397,
+      "sha256": "563af9e37d72c41b785444fd78a78d5b5c93aa9f6d8d752af87663ba0264b1d3",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 1,
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "03_빈방배경/empty_room_raw.jsonl",
+      "source_path": "empty_room_raw.jsonl",
+      "bytes": 447417,
+      "sha256": "d5df929f0eaa6673467a9163d43d657abfb1958fc485858c61d03aad02395052",
+      "records": 123,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 123,
+      "time_min": "2026-08-11T16:19:51.523+09:00",
+      "time_max": "2026-08-11T16:20:03.676+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "02_수집세션/세션미지정_20260811/events_collect.jsonl",
+      "source_path": "events_collect.jsonl",
+      "bytes": 798016,
+      "sha256": "3ee527ff9261a93cfbe0620923baa6030d752790e9acbdb8fc8a619d5b0759d7",
+      "records": 11,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 800,
+      "source_line_last": 810,
+      "time_min": "2026-08-11T16:19:05",
+      "time_max": "2026-08-11T16:21:14",
+      "labels": {
+        "still": 1,
+        "fast_sit": 10
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "02_수집세션/fall_5people_20260813_1/events_fall_5people_20260813_1.jsonl",
+      "source_path": "events_fall_5people_20260813_1.jsonl",
+      "bytes": 9307418,
+      "sha256": "b76c6d24c07a71aeb0e552a90d0faf3841e8430769fe5e53a77d4d6c76591acd",
+      "records": 137,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 137,
+      "time_min": "2026-08-13T15:08:49",
+      "time_max": "2026-08-13T15:25:30",
+      "labels": {
+        "fall": 50,
+        "fast_sit": 6,
+        "wave": 25,
+        "walk": 17,
+        "still": 15,
+        "crouch": 24
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "02_수집세션/fall_pre3s_20260814_1/events_fall_pre3s_20260814_1.jsonl",
+      "source_path": "events_fall_pre3s_20260814_1.jsonl",
+      "bytes": 17104384,
+      "sha256": "07e4adf1167fa74a3c844af6b450d7a8e58f4cf4932d6c9f55c518e5f4540bf2",
+      "records": 138,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 138,
+      "time_min": "2026-08-14T15:11:03",
+      "time_max": "2026-08-14T15:43:12",
+      "labels": {
+        "fall": 51,
+        "crouch": 31,
+        "wave": 26,
+        "walk": 15,
+        "still": 15
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "02_수집세션/fall_recollect_20260814_1/events_fall_recollect_20260814_1.jsonl",
+      "source_path": "events_fall_recollect_20260814_1.jsonl",
+      "bytes": 11579402,
+      "sha256": "31512d564ea781f9eb59535451a218366783013e5f2b68411ba1a6a178c26b28",
+      "records": 137,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 137,
+      "time_min": "2026-08-14T13:02:27",
+      "time_max": "2026-08-14T13:31:13",
+      "labels": {
+        "fall": 52,
+        "crouch": 30,
+        "wave": 25,
+        "walk": 15,
+        "still": 15
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "02_수집세션/fan_vib_levels/events_fan_vib_levels.jsonl",
+      "source_path": "events_fan_vib_levels.jsonl",
+      "bytes": 1905993,
+      "sha256": "ac8196e9b6371eff963f70543a311a0e0108738de51b3da593d6fa93c5c1130a",
+      "records": 30,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 30,
+      "time_min": "2026-08-18T16:27:27",
+      "time_max": "2026-08-18T16:32:01",
+      "labels": {
+        "vib_low": 10,
+        "vib_mid": 10,
+        "vib_high": 10
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "02_수집세션/pinch_motion_0821/events_pinch_motion_0821.jsonl",
+      "source_path": "events_pinch_motion_0821.jsonl",
+      "bytes": 10634882,
+      "sha256": "ed86a88ed93b21344c2270725138e1b03630ea8c675cbe2b482d79f4781c0346",
+      "records": 105,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 105,
+      "time_min": "2026-08-21T16:11:36",
+      "time_max": "2026-08-21T16:22:19",
+      "labels": {
+        "still": 30,
+        "walk": 30,
+        "crouch": 15,
+        "pinch_motion": 30
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "02_수집세션/pinch_video_0824/events_pinch_video_0824.jsonl",
+      "source_path": "events_pinch_video_0824.jsonl",
+      "bytes": 3358369,
+      "sha256": "2dfeac7fc15efc8ddb6ea25a17a49af18fc94284169b0e3d5963dbcccca36524",
+      "records": 30,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 30,
+      "time_min": "2026-08-24T13:40:59",
+      "time_max": "2026-08-24T13:44:07",
+      "labels": {
+        "pinch_motion": 30
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "02_수집세션/pinch_video_A_neg_0824/events_pinch_video_A_neg_0824.jsonl",
+      "source_path": "events_pinch_video_A_neg_0824.jsonl",
+      "bytes": 3927265,
+      "sha256": "74982ea71a0d44c9b8b020cbf4c65778869bd92953b06c7d58e22c2f6946dd5e",
+      "records": 30,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 30,
+      "time_min": "2026-08-24T14:46:59",
+      "time_max": "2026-08-24T14:50:47",
+      "labels": {
+        "still": 10,
+        "walk": 10,
+        "crouch": 10
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "02_수집세션/roi_20260812_1/events_roi_20260812_1.jsonl",
+      "source_path": "events_roi_20260812_1.jsonl",
+      "bytes": 13734443,
+      "sha256": "ce898a525a3fea84a0e695f67c155e02ba9766d571f581281492c27590cbd88d",
+      "records": 178,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 178,
+      "time_min": "2026-08-12T15:38:59",
+      "time_max": "2026-08-12T16:03:41",
+      "labels": {
+        "fall": 40,
+        "walk": 20,
+        "still": 42,
+        "crouch": 20,
+        "exit": 20,
+        "wave": 36
+      },
+      "source_nonstandard_rows": 1
+    },
+    {
+      "path": "04_판정로그/2026-08-06/fall_suspected_20260806.jsonl",
+      "source_path": "fall_suspected.jsonl",
+      "bytes": 13091,
+      "sha256": "a7be2d81416f3f49f3221c44202e2bffdd589627dbc92f492b0d67c29b78a0d9",
+      "records": 6,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 6,
+      "time_min": "2026-08-06T14:07:00.860+09:00",
+      "time_max": "2026-08-06T14:14:41.090+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-14/fall_suspected_20260814.jsonl",
+      "source_path": "fall_suspected.jsonl",
+      "bytes": 4379,
+      "sha256": "a635bf3ee60f248edbc5e5948e127117e1c0df9fc2cc067d5edddd14745fb9bd",
+      "records": 2,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 7,
+      "source_line_last": 8,
+      "time_min": "2026-08-14T14:51:05.680+09:00",
+      "time_max": "2026-08-14T14:51:41.290+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-08-20/fall_suspected_20260820.jsonl",
+      "source_path": "fall_suspected.jsonl",
+      "bytes": 2203,
+      "sha256": "5f286a81d8e777302522691f70f998f039ab8b08275e0e7aa5e0e9618c67879c",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 9,
+      "source_line_last": 9,
+      "time_min": "2026-08-20T11:43:46.180+09:00",
+      "time_max": "2026-08-20T11:43:46.180+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/2026-09-02/fall_suspected_20260902.jsonl",
+      "source_path": "fall_suspected.jsonl",
+      "bytes": 2197,
+      "sha256": "60e53387258d3d05d626520970132985caeb4e837538e732aaabbf47696f5045",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 10,
+      "source_line_last": 10,
+      "time_min": "2026-09-02T16:39:49.210+09:00",
+      "time_max": "2026-09-02T16:39:49.210+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "01_미확인_인원1_20261016/fall_suspected_20261016.jsonl",
+      "source_path": "fall_suspected.jsonl",
+      "bytes": 2155,
+      "sha256": "664c82d2b6b0f18fe6eafbd945c6c8f311cfa6ca8bc11eefd2ef38d1515733a2",
+      "records": 1,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 11,
+      "source_line_last": 11,
+      "time_min": "2026-10-16T16:57:31.800+09:00",
+      "time_max": "2026-10-16T16:57:31.800+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "01_미확인_인원1_20261016/레이더_프레임/stage1_filtered.part001.jsonl",
+      "source_path": "stage1_filtered.json",
+      "bytes": 23337582,
+      "sha256": "4fc92e4a938f8327b66c9f689751e19139db694035d6b2107f33452840d049d6",
+      "records": 8000,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 8000,
+      "time_min": "2026-10-16T16:30:24.258+09:00",
+      "time_max": "2026-10-16T16:43:44.241+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "01_미확인_인원1_20261016/레이더_프레임/stage1_filtered.part002.jsonl",
+      "source_path": "stage1_filtered.json",
+      "bytes": 24967192,
+      "sha256": "1412072cabcd138516fe55d4cec22a997394a4f5604f60b78f73d691e979b0bc",
+      "records": 8000,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 8001,
+      "source_line_last": 16000,
+      "time_min": "2026-10-16T16:43:44.343+09:00",
+      "time_max": "2026-10-16T16:57:04.430+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "01_미확인_인원1_20261016/레이더_프레임/stage1_filtered.part003.jsonl",
+      "source_path": "stage1_filtered.json",
+      "bytes": 20946774,
+      "sha256": "e5ac03acec34f147166b0bc19e295d86e411416934c5b0b88726e63bc7d24917",
+      "records": 8000,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 16001,
+      "source_line_last": 24000,
+      "time_min": "2026-10-16T16:57:04.531+09:00",
+      "time_max": "2026-10-16T17:10:24.455+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "01_미확인_인원1_20261016/레이더_프레임/stage1_filtered.part004.jsonl",
+      "source_path": "stage1_filtered.json",
+      "bytes": 11961968,
+      "sha256": "a8c91c33ce4cdcd6f26de52ddc0272036732a318e5a5ae15cbe7e802987722b9",
+      "records": 3647,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 24001,
+      "source_line_last": 27647,
+      "time_min": "2026-10-16T17:10:24.557+09:00",
+      "time_max": "2026-10-16T17:16:29.067+09:00",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "05_과거라벨백업/deploy_backup_20260821_154130/events_pinch_motion_0821_before_still_20260821_164625.jsonl",
+      "source_path": "deploy_backup_20260821_154130/events_pinch_motion_0821_before_still_20260821_164625.jsonl",
+      "bytes": 10634912,
+      "sha256": "849e6e66301eb59473361a8aca4b2a54f2b17d22db73ad822ec431be406c283d",
+      "records": 105,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 105,
+      "time_min": "2026-08-21T16:11:36",
+      "time_max": "2026-08-21T16:22:19",
+      "labels": {
+        "normal": 30,
+        "walk": 30,
+        "crouch": 15,
+        "pinch_motion": 30
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_collect.jsonl",
+      "source_path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_collect.jsonl",
+      "bytes": 798017,
+      "sha256": "2abe709a1064566e651f3b23573d9b815dc34921bdcfe20d93270fce7f78b412",
+      "records": 11,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 800,
+      "source_line_last": 810,
+      "time_min": "2026-08-11T16:19:05",
+      "time_max": "2026-08-11T16:21:14",
+      "labels": {
+        "normal": 1,
+        "fast_sit": 10
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_5people_20260813_1.jsonl",
+      "source_path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_5people_20260813_1.jsonl",
+      "bytes": 9307433,
+      "sha256": "815135eb6578133f03780c0b69409944cbf2be7f41ad9116d604c14bb3097e5a",
+      "records": 137,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 137,
+      "time_min": "2026-08-13T15:08:49",
+      "time_max": "2026-08-13T15:25:30",
+      "labels": {
+        "fall": 50,
+        "fast_sit": 6,
+        "wave": 25,
+        "walk": 17,
+        "normal": 15,
+        "crouch": 24
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_pre3s_20260814_1.jsonl",
+      "source_path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_pre3s_20260814_1.jsonl",
+      "bytes": 17104399,
+      "sha256": "ba79c64e39453bc4a51a2c1e4e99dc78e03572977e2c49b02f3910cddad709d3",
+      "records": 138,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 138,
+      "time_min": "2026-08-14T15:11:03",
+      "time_max": "2026-08-14T15:43:12",
+      "labels": {
+        "fall": 51,
+        "crouch": 31,
+        "wave": 26,
+        "walk": 15,
+        "normal": 15
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_recollect_20260814_1.jsonl",
+      "source_path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_fall_recollect_20260814_1.jsonl",
+      "bytes": 11579417,
+      "sha256": "e927c0dc4ade124c3fc9ba3677c2ca62686d8aaa67015eb817e9d439585836da",
+      "records": 137,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 137,
+      "time_min": "2026-08-14T13:02:27",
+      "time_max": "2026-08-14T13:31:13",
+      "labels": {
+        "fall": 52,
+        "crouch": 30,
+        "wave": 25,
+        "walk": 15,
+        "normal": 15
+      },
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "05_과거라벨백업/deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_roi_20260812_1.jsonl",
+      "source_path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_roi_20260812_1.jsonl",
+      "bytes": 13734464,
+      "sha256": "78101851e0b80b866efece2dcb68140931a6a4723df5921cec447d09f0b2a8b9",
+      "records": 178,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 178,
+      "time_min": "2026-08-12T15:38:59",
+      "time_max": "2026-08-12T16:03:41",
+      "labels": {
+        "fall": 40,
+        "walk": 20,
+        "normal": 21,
+        "crouch": 20,
+        "exit": 20,
+        "wave": 36,
+        "still": 21
+      },
+      "source_nonstandard_rows": 1
+    },
+    {
+      "path": "01_미확인_인원1_20261016/실행기록/jetson_sender_demo_20261016.jsonl",
+      "source_path": "logs/jetson_sender_demo_20261016.log",
+      "bytes": 530909,
+      "sha256": "ea67a2790fdc5add676316aa8429f9a6ff3acdbe3efb39421dd8f63b4c406a7c",
+      "records": 2689,
+      "method": "text log wrapped with raw_line preserving original line-ending bytes"
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260824_131201.jsonl",
+      "source_path": "logs/pinch_shadow_20260824_131201.jsonl",
+      "bytes": 6479,
+      "sha256": "276aef9b4c8bf33eb868fc0c7ce4eae6be12e334f7e48357142e60f5313ac3ae",
+      "records": 23,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 23,
+      "time_min": "2026-08-24T13:12:01",
+      "time_max": "2026-08-24T13:13:13",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260824_132528.jsonl",
+      "source_path": "logs/pinch_shadow_20260824_132528.jsonl",
+      "bytes": 3661,
+      "sha256": "9b70b4bb1131ea89e6fe0ee28d1065253c82e2319dcf58f1e949f98b1418cbba",
+      "records": 13,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 13,
+      "time_min": "2026-08-24T13:25:28",
+      "time_max": "2026-08-24T13:26:06",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260824_151625.jsonl",
+      "source_path": "logs/pinch_shadow_20260824_151625.jsonl",
+      "bytes": 10733,
+      "sha256": "cccb0223a05be475940afdec7e8367667ab1f3dbd593f252b1743eb44ddc6498",
+      "records": 38,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 38,
+      "time_min": "2026-08-24T15:16:25",
+      "time_max": "2026-08-24T15:18:49",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260825_164854.jsonl",
+      "source_path": "logs/pinch_shadow_20260825_164854.jsonl",
+      "bytes": 7622,
+      "sha256": "4ada42645833d0bdbee8731168a741aa6e0e2d50ffc107023aa81fe8a106725e",
+      "records": 27,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 27,
+      "time_min": "2026-08-25T16:48:54",
+      "time_max": "2026-08-25T16:49:53",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260826_134306.jsonl",
+      "source_path": "logs/pinch_shadow_20260826_134306.jsonl",
+      "bytes": 26807,
+      "sha256": "7f9c8a8ae068f4f7f699e478f5cc0892b2cdc0d29c2bfc084b1b89d4c38365c7",
+      "records": 95,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 95,
+      "time_min": "2026-08-26T13:43:06",
+      "time_max": "2026-08-26T13:54:36",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260826_141725.jsonl",
+      "source_path": "logs/pinch_shadow_20260826_141725.jsonl",
+      "bytes": 14966,
+      "sha256": "ddf789fdf2b48135c79efbecf8cef2173e3abb5ac3fe646c5958723696197dde",
+      "records": 53,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 53,
+      "time_min": "2026-08-26T14:17:25",
+      "time_max": "2026-08-26T14:22:15",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260826_151204.jsonl",
+      "source_path": "logs/pinch_shadow_20260826_151204.jsonl",
+      "bytes": 34009,
+      "sha256": "ec8ebca2ae7b332be7ce4d21f3782200c296dbcb6a440fbe28a20dddbbfaba20",
+      "records": 59,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 59,
+      "time_min": "2026-08-26T15:12:04",
+      "time_max": "2026-08-26T15:15:06",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260826_155347.jsonl",
+      "source_path": "logs/pinch_shadow_20260826_155347.jsonl",
+      "bytes": 15883,
+      "sha256": "f800e26ee22d10439f61fc09227bc43b5c9a7a40ffba04f05de9c027305e1308",
+      "records": 25,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 25,
+      "time_min": "2026-08-26T15:53:47",
+      "time_max": "2026-08-26T15:55:42",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260826_160348.jsonl",
+      "source_path": "logs/pinch_shadow_20260826_160348.jsonl",
+      "bytes": 17515,
+      "sha256": "244f46aadb4768e66ee4df8f37810a0d976ee0ac5e84e77cc41244e0caaaad40",
+      "records": 26,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 26,
+      "time_min": "2026-08-26T16:03:48",
+      "time_max": "2026-08-26T16:04:28",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260827_142917.jsonl",
+      "source_path": "logs/pinch_shadow_20260827_142917.jsonl",
+      "bytes": 55947,
+      "sha256": "ac60c49fe8d1f5776b6acc17007299b0dd3e9c6325e52c225e0404365ae0e837",
+      "records": 91,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 91,
+      "time_min": "2026-08-27T14:29:17",
+      "time_max": "2026-08-27T14:33:07",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "04_판정로그/협착_shadow/pinch_shadow_20260828_120516.jsonl",
+      "source_path": "logs/pinch_shadow_20260828_120516.jsonl",
+      "bytes": 18253,
+      "sha256": "78096af04ac8545e3da53060c9d0588b6a511a0ffa976ec51f93b9f215f23454",
+      "records": 27,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 27,
+      "time_min": "2026-08-28T12:05:16",
+      "time_max": "2026-08-28T12:06:26",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "01_미확인_인원1_20261016/pinch_shadow_20261016_170107.jsonl",
+      "source_path": "logs/pinch_shadow_20261016_170107.jsonl",
+      "bytes": 32309,
+      "sha256": "a4766e02d3b8fed896328f95c3fc3b37de6b1e8dba5010a43db7e3421c0a2e23",
+      "records": 49,
+      "method": "complete original lines retained; source dates filter mixed files",
+      "source_line_first": 1,
+      "source_line_last": 49,
+      "time_min": "2026-10-16T17:01:07",
+      "time_max": "2026-10-16T17:04:12",
+      "source_nonstandard_rows": 0
+    },
+    {
+      "path": "01_미확인_인원1_20261016/실행기록/radar_parser_demo_20261016.jsonl",
+      "source_path": "logs/radar_parser_demo_20261016.log",
+      "bytes": 3551784,
+      "sha256": "26498f7651f6ffb833713001aea2c767b38e3b0cbcb93c1a8911535a382dd429",
+      "records": 29142,
+      "method": "text log wrapped with raw_line preserving original line-ending bytes"
+    },
+    {
+      "path": "01_미확인_인원1_20261016/실행기록/user_ui_demo_20261016.jsonl",
+      "source_path": "logs/user_ui_demo_20261016.log",
+      "bytes": 426,
+      "sha256": "2ce67f370a5404ff994e35167aa68dc8d274653a4201554e537911e43c831874",
+      "records": 2,
+      "method": "text log wrapped with raw_line preserving original line-ending bytes"
+    },
+    {
+      "path": "05_과거라벨백업/파일명백업/events_pinch_video_0824_20260824_134544.jsonl",
+      "source_path": "events_pinch_video_0824.jsonl.bak_20260824_134544",
+      "bytes": 3467580,
+      "sha256": "5e901cdc5a452a95cdbd6799455ea072019efde411f9a24dde187c4d96490760",
+      "records": 31,
+      "method": "byte-identical complete original backup",
+      "source_line_first": 1,
+      "source_line_last": 31,
+      "source_nonstandard_rows": 0,
+      "time_min": "2026-08-24T13:40:54",
+      "time_max": "2026-08-24T13:44:07",
+      "labels": {
+        "pinch_motion": 31
+      }
+    }
+  ]
+}

@@ -1,0 +1,6502 @@
+{
+  "policy": "비표준 원본 값을 고치지 않고 그대로 보존함. 엄격 JSON 호환성 결함을 숨기지 않음.",
+  "affected_source_rows": 928,
+  "findings": [
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27127,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27128,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27129,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27130,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27131,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27132,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27133,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27134,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27135,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27136,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27137,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27138,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27139,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27140,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27141,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27142,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27143,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27144,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27145,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27146,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27147,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27148,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27149,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27150,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27151,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27152,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27153,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27154,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27155,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27156,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27157,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27158,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27159,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27160,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27161,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27162,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27163,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27164,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27165,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27166,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27167,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27168,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27169,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27170,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27171,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27172,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27173,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27174,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27175,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27176,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27177,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27178,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27179,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27180,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27181,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27182,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27183,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27184,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27185,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27186,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27187,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27188,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27189,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27190,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27191,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27192,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27193,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27194,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27195,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27196,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27197,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27198,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27199,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27200,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27201,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27202,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27203,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27204,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27205,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27206,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27207,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27208,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27209,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27210,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27211,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27212,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27213,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27214,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27215,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27216,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27217,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27218,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27219,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27220,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27221,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27222,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27223,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27224,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27225,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27226,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27227,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27228,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27229,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27230,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27231,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27232,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27233,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27234,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27235,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27236,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27237,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27238,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27239,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27240,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27241,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27242,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27243,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27244,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27245,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27246,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27247,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27248,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27249,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27250,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27251,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27252,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27253,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27254,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27255,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27256,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27257,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27258,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27259,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27260,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27261,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27262,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27263,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27264,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27265,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27266,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27267,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27268,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27269,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27270,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27271,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27272,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27273,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27274,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27275,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27276,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27277,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27278,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27279,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27280,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27281,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27282,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27283,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27284,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27285,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27286,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27287,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27288,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27289,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27290,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27291,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27292,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27293,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27294,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27295,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27296,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27297,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27298,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27299,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27300,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27301,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27302,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27303,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27304,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27305,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27306,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27307,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27308,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27309,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27310,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27311,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27312,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27313,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27314,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27315,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27316,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27317,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27318,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27319,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27320,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27321,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27322,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27323,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27324,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27325,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27326,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27327,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27328,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27329,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27330,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27331,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27332,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27333,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27334,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27335,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27336,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27337,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27338,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27339,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27340,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27341,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27342,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27343,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27344,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27345,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27346,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27347,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27348,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27349,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27350,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27351,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27352,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27353,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27354,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27355,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27356,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27357,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27358,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27359,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27360,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27361,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27362,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27363,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27364,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27365,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27366,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27367,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27368,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27369,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27370,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27371,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27372,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27373,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27374,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27375,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27376,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27377,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27378,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27379,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27380,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27381,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27382,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27383,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27384,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27385,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27386,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27387,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27388,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27389,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27390,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27391,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27392,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27393,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27394,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27395,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27396,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27397,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27398,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27399,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27400,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27401,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27402,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27403,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27404,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27405,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27406,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27407,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27408,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27409,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27410,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27411,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27412,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27413,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27414,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27415,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27416,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27417,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27418,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27419,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27420,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27421,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27422,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27423,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27424,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27425,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27426,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27427,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27428,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27429,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27430,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27431,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27432,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27433,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27434,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27435,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27436,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27437,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27438,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27439,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27440,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27441,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27442,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27443,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27444,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27445,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27446,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27447,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27448,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27449,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27450,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27451,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27452,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27453,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27454,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27455,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27456,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27457,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27458,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27459,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27460,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27461,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27462,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27463,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27464,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27465,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27466,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27467,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27468,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27469,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27470,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27471,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27472,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27473,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27474,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27475,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27476,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27477,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27478,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27479,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27480,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27481,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27482,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27483,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27484,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27485,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27486,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27487,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27488,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27489,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27490,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27491,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27492,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27493,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27494,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27495,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27496,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27497,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27498,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27499,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27500,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27501,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27502,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27503,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27504,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27505,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27506,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27507,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27508,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27509,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27510,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27511,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27512,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27513,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27514,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27515,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27516,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27517,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27518,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27519,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27520,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27521,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27522,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27523,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27524,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27525,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27526,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27527,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27528,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27529,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27530,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27531,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27532,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27533,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27534,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27535,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27536,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27537,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27538,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27539,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27540,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27541,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27542,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27543,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27544,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27545,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27546,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27547,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27548,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27549,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27550,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27551,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27552,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27553,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27554,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27555,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27556,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27557,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27558,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27559,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27560,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27561,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27562,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27563,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27564,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27565,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27566,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27567,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27568,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27569,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27570,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27571,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27572,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27573,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27574,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27575,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27576,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27577,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27578,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27579,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27580,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27581,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27582,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27583,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27584,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27585,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27586,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27587,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27588,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27589,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27590,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27591,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27592,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27593,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27594,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27595,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27596,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27597,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27598,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27599,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27600,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27601,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27602,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27603,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27604,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27605,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27606,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27607,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27608,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27609,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27610,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27611,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27612,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27613,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27614,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27615,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27616,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27617,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27618,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27619,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27620,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27621,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27622,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27623,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27624,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27625,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27626,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27627,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27628,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27629,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27630,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27631,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27632,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27633,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27634,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27635,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27636,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27637,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27638,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27639,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27640,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27641,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27642,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27643,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27644,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27645,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27646,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27647,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27648,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27649,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27650,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27651,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27652,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27653,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27654,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27655,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27656,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27657,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27658,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27659,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27660,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27661,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27662,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27663,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27664,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27665,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27666,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27667,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27668,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27669,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27670,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27671,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27672,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27673,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27674,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27675,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27676,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27677,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27678,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27679,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27680,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27681,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27682,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27683,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27684,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27685,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27686,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27687,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27688,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27689,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27690,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27691,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27692,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27693,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27694,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27695,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27696,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27697,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27698,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27699,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27700,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27701,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27702,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27703,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27704,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27705,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27706,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27707,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27708,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27709,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27710,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27711,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27712,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27713,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27714,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27715,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27716,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27717,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27718,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27719,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27720,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27721,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27722,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27723,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27724,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27725,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27726,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27727,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27728,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27729,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27730,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27731,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27732,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27733,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27734,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27735,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27736,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27737,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27738,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27739,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27740,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27741,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27742,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27743,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27744,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27745,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27746,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27747,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27748,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27749,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27750,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27751,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27752,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27753,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27754,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27755,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27756,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27757,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27758,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27759,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27760,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27761,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27762,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27763,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27764,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27765,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27766,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27767,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27768,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27769,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27770,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27771,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27772,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27773,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27774,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27775,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27776,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27777,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27778,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27779,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27780,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27781,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27782,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27783,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27784,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27785,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27786,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27787,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27788,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27789,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27790,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27791,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27792,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27793,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27794,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27795,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27796,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27797,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27798,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27799,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27800,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27801,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27802,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27803,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27804,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27805,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27806,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27807,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27808,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27809,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27810,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27811,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27812,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27813,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27814,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27815,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27816,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27817,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27818,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27819,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27820,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27821,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27822,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27823,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27824,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27825,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27826,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27827,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27828,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27829,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27830,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27831,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27832,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27833,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27834,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27835,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27836,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27837,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27838,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27839,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27840,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27841,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27842,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27843,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27844,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27845,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27846,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27847,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27848,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27849,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27850,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27851,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27852,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27853,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27854,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27855,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27856,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27857,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27858,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27859,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27860,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27861,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27862,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27863,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27864,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27865,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27866,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27867,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27868,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27869,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27870,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27871,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27872,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27873,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27874,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27875,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27876,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27877,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27878,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27879,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27880,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27881,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27882,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27883,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27884,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27885,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27886,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27887,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27888,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27889,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27890,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27891,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27892,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27893,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27894,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27895,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27896,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27897,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27898,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27899,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27900,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27901,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27902,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27903,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27904,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27905,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27906,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27907,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27908,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27909,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27910,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27911,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27912,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27913,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27914,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27915,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27916,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27917,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27918,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27919,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27920,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27921,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27922,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27923,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27924,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27925,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27926,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27927,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27928,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27929,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27930,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27931,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27932,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27933,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27934,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27935,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27936,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27937,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27938,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27939,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27940,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27941,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27942,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27943,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27944,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27945,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27946,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27947,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27948,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27949,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27950,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27951,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27952,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27953,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27954,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27955,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27956,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27957,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27958,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27959,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27960,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27961,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27962,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27963,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27964,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27965,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27966,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27967,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27968,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27969,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27970,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27971,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27972,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27973,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27974,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27975,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27976,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27977,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27978,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27979,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27980,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27981,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27982,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27983,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27984,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27985,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27986,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27987,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27988,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27989,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27990,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27991,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27992,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27993,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27994,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27995,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27996,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27997,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27998,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 27999,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28000,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28001,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28002,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28003,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28004,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28005,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28006,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28007,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28008,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28009,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28010,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28011,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28012,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28013,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28014,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28015,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28016,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28017,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28018,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28019,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28020,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28021,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28022,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28023,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28024,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28025,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28026,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28027,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28028,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28029,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28030,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28031,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28032,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28033,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28034,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28035,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28036,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28037,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28038,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28039,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28040,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28041,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28042,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28043,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28044,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28045,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28046,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28047,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28048,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28049,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28050,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28051,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "clf_decisions.jsonl",
+      "source_line": 28052,
+      "nonstandard_constants": [
+        "Infinity"
+      ]
+    },
+    {
+      "source_path": "events_roi_20260812_1.jsonl",
+      "source_line": 93,
+      "nonstandard_constants": [
+        "NaN"
+      ]
+    },
+    {
+      "source_path": "deploy_backup_20260821_154130/normal_to_still_all_20260821_165106/events_roi_20260812_1.jsonl",
+      "source_line": 93,
+      "nonstandard_constants": [
+        "NaN"
+      ]
+    }
+  ]
+}
